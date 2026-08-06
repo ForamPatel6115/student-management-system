@@ -1,0 +1,62 @@
+[
+    {
+        "id": "1",
+        "name": "foram",
+        "age": "20",
+        "course": "aiml"
+    },
+    {
+        "id": "2",
+        "name": "manav",
+        "age": "21",
+        "course": "AIML"
+    },
+    {
+        "id": "3",
+        "name": "priya",
+        "age": "21",
+        "course": "cybersecurity"
+    },
+    {
+        "id": "4",
+        "name": "bhargav",
+        "age": "19",
+        "course": "python "
+    },
+    {
+        "id": "5",
+        "name": "sneha",
+        "age": "20",
+        "course": "web development"
+    },
+    {
+        "id": "6",
+        "name": "neha",
+        "age": "22",
+        "course": "blockchain"
+    },
+    {
+        "id": "7",
+        "name": "arjun",
+        "age": "21",
+        "course": "machine learning"
+    },
+    {
+        "id": "8",
+        "name": "kiran",
+        "age": "25",
+        "course": "full stack"
+    },
+    {
+        "id": "9",
+        "name": "meera",
+        "age": "20",
+        "course": "ui/ux design"
+    },
+    {
+        "id": "10",
+        "name": "prushti",
+        "age": "18",
+        "course": "modeling"
+    }
+]
